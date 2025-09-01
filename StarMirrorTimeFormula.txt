@@ -1,0 +1,21 @@
+﻿# Star Mirror Time Formula 🌌🪞🦁
+
+## Definition
+The image we see of stars in a mirror is not their present state, but their past, delayed by the time it takes light to travel.
+
+## Formula
+$$
+Image_{mirror}(t) = Reality\left(t - \frac{d + D}{c}\right)
+$$
+
+- d: Distance from the star to the mirror  
+- D: Distance from the mirror to the observer  
+- c: Speed of light  
+
+## Explanation
+This formula is inspired by the fundamental principle of physics: the finite speed of light.  
+It expresses that what we see in the mirror is the *past reality* of the stars, shifted back in time by the travel duration of light across the path.  
+
+---
+
+© 2025 by **Marziyye Qasemie** 🦁✨
